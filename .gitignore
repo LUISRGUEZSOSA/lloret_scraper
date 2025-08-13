@@ -1,0 +1,15 @@
+.env
+node_modules
+scraper_bot_google_cloud_key_2.json
+# Secrets
+scraper_bot_google_cloud_key.json
+scraper_bot_google_cloud_key_2.json
+.env
+*.key.json
+*_google_cloud_key*.json
+# Secrets
+scraper_bot_google_cloud_key.json
+scraper_bot_google_cloud_key_2.json
+*.key.json
+*_google_cloud_key*.json
+.env
