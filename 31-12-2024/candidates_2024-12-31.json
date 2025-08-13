@@ -1,0 +1,92 @@
+{
+  "Diari de Girona": {
+    "seed": "https://www.diaridegirona.cat/",
+    "key": "diaridegirona.cat",
+    "status": 200,
+    "final_url": "https://www.diaridegirona.cat/",
+    "total_internal": 224,
+    "candidates": []
+  },
+  "ACN": {
+    "seed": "https://www.acn.cat/",
+    "key": "acn.cat",
+    "status": 200,
+    "final_url": "https://www.acn.cat/",
+    "total_internal": 33,
+    "candidates": []
+  },
+  "Lloret Gaceta": {
+    "seed": "https://lloretgaceta.com/",
+    "key": "lloretgaceta.com",
+    "status": 200,
+    "final_url": "https://lloretgaceta.com/",
+    "total_internal": 176,
+    "candidates": []
+  },
+  "CCMA": {
+    "seed": "https://www.ccma.cat/324/",
+    "key": "ccma.cat",
+    "status": 200,
+    "final_url": "https://www.3cat.cat/324/",
+    "total_internal": 287,
+    "candidates": []
+  },
+  "El Punt Avui": {
+    "seed": "https://www.elpuntavui.cat/",
+    "key": "elpuntavui.cat",
+    "status": 200,
+    "final_url": "https://www.elpuntavui.cat/barcelona.html",
+    "total_internal": 194,
+    "candidates": []
+  },
+  "EFE": {
+    "seed": "https://efe.com/",
+    "key": "efe.com",
+    "status": 200,
+    "final_url": "https://efe.com/",
+    "total_internal": 47,
+    "candidates": []
+  },
+  "La Vanguardia": {
+    "seed": "https://www.lavanguardia.com/",
+    "key": "lavanguardia.com",
+    "status": 200,
+    "final_url": "https://www.lavanguardia.com/",
+    "total_internal": 230,
+    "candidates": []
+  },
+  "MSN (España · Viajes/Noticias)": {
+    "seed": "https://www.msn.com/es-es/viajes/noticias/",
+    "key": "msn.com",
+    "status": 200,
+    "final_url": "https://www.msn.com/es-es/viajes/noticias/",
+    "total_internal": 0,
+    "candidates": []
+  },
+  "El Gerió": {
+    "seed": "https://www.gerio.cat/",
+    "key": "gerio.cat",
+    "status": 200,
+    "final_url": "https://www.gerio.cat/",
+    "total_internal": 81,
+    "candidates": []
+  },
+  "Nova Ràdio Lloret": {
+    "seed": "https://www.novaradiolloret.org/",
+    "key": "novaradiolloret.org",
+    "status": 200,
+    "final_url": "https://www.novaradiolloret.org/",
+    "total_internal": 57,
+    "candidates": []
+  },
+  "Canal Ajuntament": {
+    "seed": "https://www.canalajuntament.cat/",
+    "key": "canalajuntament.cat",
+    "status": 200,
+    "final_url": "https://www.canalajuntament.cat/",
+    "total_internal": 116,
+    "candidates": []
+  },
+  "GLOBAL_SEARCH": [],
+  "ALL_LINKS": []
+}
